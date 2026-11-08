@@ -4,9 +4,9 @@ layout {
     center-focused-column "never"
 
     preset-column-widths {
-        proportion 0.3333
+        proportion 0.33
         proportion 0.5
-        proportion 0.66666
+        proportion 0.66
         proportion 1.0
     }
 
@@ -40,8 +40,8 @@ layout {
 
 blur {
   passes 3
-  offset 2.0
-  noise 0.06
+  offset 3
+  noise 0.02
   saturation 1.0
 }
 

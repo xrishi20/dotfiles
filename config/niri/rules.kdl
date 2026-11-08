@@ -23,17 +23,17 @@ window-rule {
     block-out-from "screen-capture"
 }
 
-// Floating Noctalia settings window.
+// Floating windows.
 window-rule {
-  match app-id="dev.noctalia.Noctalia"
+  match app-id="dev.noctalia.Noctalia|xdg-desktop-portal"
   open-floating true
-  default-column-width { fixed 1080; }
-  default-window-height { fixed 920; }
+  default-column-width { proportion 0.5; }
+  default-window-height { proportion 0.7; }
 }
 
 // Browser Default Width
 window-rule {
-  match app-id="helium-browser|librewolf"
+  match app-id="librewolf"
   open-maximized true
 }
 
