@@ -1,0 +1,86 @@
+[keybinds]
+"Mod+Comma" = { action = "spawn noctalia msg settings-toggle" }
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher" }
+"Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }
+"Alt+Escape" = { action = "window-close", repeat = false }
+"Mod+Shift+Delete" = { action = "spawn noctalia msg panel-toggle session", allow_when_locked = false }
+"Alt+Tab" = "spawn noctalia msg window-switcher hold"
+
+# Applications
+"Mod+C" = { action = "spawn zeditor", repeat = false }
+"Mod+E" = { action = "spawn luciole", repeat = true }
+"Mod+T" = { action = "spawn librewolf", repeat = false }
+"Mod+Return" = { action = "spawn kitty", repeat = false }
+
+# Color Picker
+"Mod+K" = "spawn pastel format hex pick | wl-copy && noctalia msg notification-show \"Copied $(wl-paste)\""
+
+# Screenshot
+"Print" = "spawn noctalia msg screenshot-region"
+"Ctrl+Print" = "spawn noctalia msg screenshot-output"
+"Shift+Print" = "spawn noctalia msg screenshot-window"
+
+# System
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# Window Focus
+"Mod+Up" = "window-focus-up"
+"Mod+Down" = "window-focus-down"
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+
+# Window Move
+"Mod+Shift+Up" = "window-move-up"
+"Mod+Shift+Down" = "window-move-down"
+"Mod+Shift+Left" = "column-move-left"
+"Mod+Shift+Right" = "column-move-right"
+
+# Window Management
+"Mod+G" = { action = "window-toggle-floating", repeat = false }
+"Mod+Shift+G" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+
+# Window Resize
+"Mod+Minus" = "window-modify-primary-extent -0.1"
+"Mod+Equal" = "window-modify-primary-extent +0.1"
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.1"
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.1"
+
+# Zooooom!!
+"Ctrl+Alt+WheelUp" = "zoom-in"
+"Ctrl+Alt+WheelDown" = "zoom-out"
+
+# Overview
+"Mod+Tab" = { action = "overview-toggle", repeat = false }
+
+# Workspace Switch
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+
+# Move Window to Workspace
+"Mod+Shift+1" = "window-move-to-workspace --index 1"
+"Mod+Shift+2" = "window-move-to-workspace --index 2"
+"Mod+Shift+3" = "window-move-to-workspace --index 3"
+"Mod+Shift+4" = "window-move-to-workspace --index 4"
+"Mod+Shift+5" = "window-move-to-workspace --index 5"
+"Mod+Shift+6" = "window-move-to-workspace --index 6"
+"Mod+Shift+7" = "window-move-to-workspace --index 7"
+"Mod+Shift+8" = "window-move-to-workspace --index 8"
+"Mod+Shift+9" = "window-move-to-workspace --index 9"

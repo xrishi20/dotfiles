@@ -2,8 +2,8 @@
 calendar_credentials_v1 = true
 
 [theme_templates]
-applied_builtin_ids = "gtk3 gtk4 kcolorscheme kitty niri qt"
-applied_community_ids = "fastfetch papirus-icons zed"
+applied_builtin_ids = "gtk3 gtk4 kcolorscheme kitty luciole qt umbriel"
+applied_community_ids = "fastfetch papirus-icons starship zed"
 
 [wallpaper_panel]
 flatten = false

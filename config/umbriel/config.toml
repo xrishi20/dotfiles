@@ -1,0 +1,15 @@
+[include]
+files = ["appearance.toml", "binds.toml", "io.toml", "rules.toml"]
+
+[include.optional]
+files = ["noctalia.toml"]
+
+[general]
+autostart = ["noctalia"]
+show_cheatsheet = false
+
+[environment]
+ELECTRON_OZONE_PLATFORM_HINT = "auto"
+SDL_VIDEODRIVER = "wayland"
+XCURSOR_THEME = "Vision"
+XCURSOR_SIZE = "24"

@@ -1,7 +1,7 @@
-config_version = 16
+config_version = 20
 
 [bar.default]
-background_opacity = 0.39999999105930328
+background_opacity = 0.3999999910593033
 end = [
    "tray",
    "clipboard",
@@ -44,7 +44,7 @@ visible = true
 auto_locate = true
 
 [lockscreen]
-tint_intensity = 0.099999997764825821
+tint_intensity = 0.09999999776482582
 
 [lockscreen_widgets]
 enabled = true
@@ -141,9 +141,13 @@ password_style = "random"
 polkit_agent = true
 show_location = false
 
+[shell.greeter_sync]
+auto_sync = true
+
 [shell.launcher]
 app_grid = true
 categories = false
+layout = "simple"
 show_app_actions = true
 
 [shell.panel]
@@ -152,19 +156,27 @@ session_placement = "floating"
 transparency_mode = "glass"
 wallpaper_placement = "floating"
 
+[shell.screenshot]
+directory = "~/Pictures/Screenshots"
+
 [theme]
 builtin = "Noctalia"
 community_palette = "Vesper"
 mode = "auto"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "m3-rainbow"
 
 [theme.templates]
-builtin_ids = ["gtk3", "gtk4", "kcolorscheme", "kitty", "niri", "qt"]
-community_ids = ["zed", "fastfetch", "papirus-icons"]
-
-[wallpaper]
-directory = "/home/rishi/Pictures/Wallpapers"
+builtin_ids = [
+   "gtk3",
+   "gtk4",
+   "kcolorscheme",
+   "kitty",
+   "luciole",
+   "qt",
+   "umbriel",
+]
+community_ids = ["zed", "fastfetch", "papirus-icons", "starship"]
 
 [weather]
 effects = false

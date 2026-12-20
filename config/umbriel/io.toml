@@ -1,0 +1,38 @@
+[output.DP-3]
+mode = "2560x1440@180"
+position = [0, 0]
+scale = 1
+vrr = "fullscreen"
+
+[output.eDP-1]
+mode = "1920x1200@60"
+position = [2560, 0]
+scale = 1
+vrr = "fullscreen"
+
+[input.keyboard]
+numlock_toggle = true
+
+[input.mouse]
+accel_profile = "flat"
+natural_scroll = false
+left_handed = false
+sensitivity = 0.0
+
+[input.focus]
+follows_mouse = "sloppy"
+hover_raises = false
+hover_raise_delay_ms = 500
+refocus_raises = false
+
+[input.touchpad.gestures.three_finger]
+up = "workspaces"
+down = "workspaces"
+left = "workspaces"
+right = "workspaces"
+
+[input.touchpad.gestures.four_finger]
+up = "overview"
+down = "overview_spread"
+left = "none"
+right = "none"
