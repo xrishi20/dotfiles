@@ -178,6 +178,9 @@ builtin_ids = [
 ]
 community_ids = ["zed", "fastfetch", "papirus-icons", "starship"]
 
+[wallpaper]
+directory = "/home/rishi/Pictures/Wallpapers"
+
 [weather]
 effects = false
 refresh_minutes = 60
