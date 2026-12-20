@@ -164,7 +164,7 @@ builtin = "Noctalia"
 community_palette = "Vesper"
 mode = "auto"
 source = "wallpaper"
-wallpaper_scheme = "m3-rainbow"
+wallpaper_scheme = "m3-fruit-salad"
 
 [theme.templates]
 builtin_ids = [
@@ -179,7 +179,7 @@ builtin_ids = [
 community_ids = ["zed", "fastfetch", "papirus-icons", "starship"]
 
 [wallpaper]
-directory = "/home/rishi/Pictures/Wallpapers"
+directory = "~/Pictures/Wallpapers"
 
 [weather]
 effects = false
