@@ -11,5 +11,5 @@ show_cheatsheet = false
 [environment]
 ELECTRON_OZONE_PLATFORM_HINT = "auto"
 SDL_VIDEODRIVER = "wayland"
-XCURSOR_THEME = "Vision"
+XCURSOR_THEME = "Qogir-white-cursors"
 XCURSOR_SIZE = "24"

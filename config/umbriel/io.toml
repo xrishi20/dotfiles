@@ -19,6 +19,10 @@ natural_scroll = false
 left_handed = false
 sensitivity = 0.0
 
+[input.cursor]
+theme = "Qogir-white-cursors"
+size = 24
+
 [input.focus]
 follows_mouse = "sloppy"
 hover_raises = false
